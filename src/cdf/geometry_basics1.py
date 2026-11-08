@@ -139,7 +139,6 @@ def create_box(base_point=None, length=10.0, width=5.0, height=3.0):
 # Example:
 #   my_box = create_box(base_point=base_point, length=length, width=width, height=height)
 
-#   test!! for pushing
 
 def copy_brep_along_z(brep, distance, copy_count):
     """
